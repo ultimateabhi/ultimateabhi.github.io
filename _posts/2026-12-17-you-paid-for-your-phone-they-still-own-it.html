@@ -1,0 +1,169 @@
+---
+layout: null
+title: "You Paid for Your Phone. They Still Own It."
+---
+{% raw %}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You Paid for Your Phone. They Still Own It.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#041a24);--ice:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f2f7);--soft:light-dark(#3d5864,#9fbcc7);--pink:#ff2e7e;--rule:light-dark(#c3dde6,#16404f);--panel:light-dark(#f2f9fb,#082a38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--ice)}
+.hero{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.draft{display:inline-block;text-decoration:none;font-size:14px;font-weight:600;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:2px 12px}
+h1{font:600 clamp(36px,6vw,58px)/1.05 "Space Grotesk",system-ui,sans-serif;margin:18px 0 14px;letter-spacing:-.01em}
+.dek{font-size:clamp(17px,2vw,20px);color:var(--soft);margin:0;max-width:34ch}
+.art{margin:0}.art img{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 18px 40px -18px #06222e66}
+.art figcaption,.strip figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 8px}
+.strip figure{margin:0}.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px;background:#fff}
+@media(max-width:560px){.strip{grid-template-columns:minmax(0,1fr)}}
+.dl{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dl button{font:600 16px Inter,system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:var(--ink);color:var(--ice);cursor:pointer}
+.dl button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}.dl button:disabled{opacity:.6;cursor:wait}
+.dl span{font-size:14px;color:var(--soft)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
+.scroll{overflow-x:auto;display:flex;gap:22px;max-width:1240px;margin:auto;padding:12px max(5vw,16px);white-space:nowrap}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+.scroll a:hover,.scroll a:focus-visible{color:var(--pink)}
+main{max-width:720px;margin:auto}
+h3{font:600 clamp(24px,3vw,30px)/1.15 "Space Grotesk",system-ui,sans-serif;margin:2.2em 0 .5em}
+main>p:first-child{font-size:20px;line-height:1.5}
+main a{color:inherit;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+main a:focus-visible,.scroll a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+sup a{text-decoration:none;color:var(--pink);font-weight:600;font-size:13px;padding:0 1px}
+ul li{margin:.35em 0}
+main>ol{list-style:none;padding:0;counter-reset:p;display:grid;gap:14px}
+main>ol>li{counter-increment:p;background:var(--panel);border-radius:14px;padding:18px 20px 18px 64px;position:relative}
+main>ol>li::before{content:counter(p);position:absolute;left:20px;top:14px;font:600 30px/1 "Space Grotesk",sans-serif;color:var(--pink)}
+main>ol>li ul{padding-left:1.1em;margin:.4em 0 0}
+#references+p,.footnote{font-size:15px;color:var(--soft)}
+.footnote hr{display:none}
+.footnote ol{padding-left:1.4em}
+.footnote li{margin:.6em 0}
+.footnote li p{margin:0}
+.footnote a{overflow-wrap:anywhere}
+footer{background:var(--ice);margin-top:48px;font-size:14px;color:var(--soft)}
+footer p{max-width:720px;margin:auto}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="hero">
+  <div>
+   <a class="draft" href="/">← Random Musings</a>
+   <h1>You Paid for Your Phone. They Still Own It.</h1>
+   <p class="dek">Phones today are built to serve the companies that sell them. As India builds its own phone industry, it should start from a different design philosophy: phones owned by the people who pay for them.</p>
+     </div>
+  <figure class="art"><img src="/assets/phone-post/tecno-modules.jpg" alt="Tecno modular concept phone at MWC 2026 with a telephoto lens module attached, other modules laid out around it" width="780" height="438"><figcaption>Tecno's modular concept at MWC 2026. Photo: Engadget</figcaption></figure>
+ </div>
+</header>
+<nav><div class="scroll"><a href="#you-can-t-change-it-fix-it-or-keep-it">You can't change it, fix it or keep it</a><a href="#it-keeps-earning-for-someone-else">It keeps earning for someone else</a><a href="#the-one-thing-they-won-t-hand-over">The one thing they won't hand over</a><a href="#a-phone-you-actually-own">A phone you actually own</a><a href="#references">References</a></div></nav>
+<main class="band">
+<p>When I bought my Galaxy S25 in India, I could unlock it and install an OS of my choice. Within months, a Samsung update removed that option, without announcement.<sup id="fnref:samsung"><a class="footnote-ref" href="#fn:samsung">1</a></sup> I paid for the phone in full. Samsung still decides what runs on it.</p>
+<p>That is the deal with every phone today. You pay for it; the company keeps control.</p>
+<h3 id="you-can-t-change-it-fix-it-or-keep-it">You can't change it, fix it or keep it</h3>
+<p>Phones you can repair, upgrade and keep for years already exist. Fairphone sells one with user-replaceable parts and software support until 2033.<sup id="fnref:fairphone"><a class="footnote-ref" href="#fn:fairphone">2</a></sup> HMD's Skyline scored 9/10 on iFixit's repairability scale.<sup id="fnref:hmd"><a class="footnote-ref" href="#fn:hmd">3</a></sup> Samsung's own rugged XCover 7 Pro has a removable battery and is still waterproof.<sup id="fnref:xcover"><a class="footnote-ref" href="#fn:xcover">4</a></sup> At MWC this year, Tecno showed a 4.9 mm modular phone with snap-on cameras and stackable battery packs.<sup id="fnref:tecno"><a class="footnote-ref" href="#fn:tecno">5</a></sup></p><div class="strip"><figure><img src="/assets/phone-post/fairphone.jpg" alt="Fairphone Gen. 6 in three colours" loading="lazy"><figcaption>Fairphone (Gen. 6). Photo: Fairphone</figcaption></figure><figure><img src="/assets/phone-post/skyline.jpg" alt="HMD Skyline taken apart into its parts" loading="lazy"><figcaption>HMD Skyline, taken apart. Photo: iFixit</figcaption></figure><figure><img src="/assets/phone-post/tecno-stack.jpg" alt="Tecno concept phone with battery modules stacked on its back" loading="lazy"><figcaption>Tecno concept with stacked modules. Photo: Engadget</figcaption></figure></div>
+<p>None of this is mass market. Mainstream phones are sealed, their parts are locked to the device by software, and the battery wears out with the phone.<sup id="fnref:repair"><a class="footnote-ref" href="#fn:repair">6</a></sup> How long your phone gets updates is the maker's call too: seven years became standard only in 2023–24, just as EU rules were about to demand it. In 2016 a Pixel got two.<sup id="fnref:support"><a class="footnote-ref" href="#fn:support">7</a></sup></p>
+<h3 id="it-keeps-earning-for-someone-else">It keeps earning for someone else</h3>
+<p>You stop paying for the phone. The phone doesn't stop paying the companies behind it.</p>
+<ul>
+<li>A 15–30% cut of almost everything you buy through apps.<sup id="fnref:stores"><a class="footnote-ref" href="#fn:stores">8</a></sup></li>
+<li>The defaults are for sale: Google paid Apple $20 billion in 2022 to be the default search engine, and Samsung $8 billion over four years for its defaults.<sup id="fnref:defaults"><a class="footnote-ref" href="#fn:defaults">9</a></sup></li>
+<li>Ads on the lock screen: in 2021, 70% of new phones under $250 in India shipped with Glance preinstalled.<sup id="fnref:glance"><a class="footnote-ref" href="#fn:glance">10</a></sup></li>
+<li>Your data: an idle phone reports to Apple or Google every few minutes, even with analytics switched off, and most Android variants send your list of installed apps with no way to opt out.<sup id="fnref:telemetry"><a class="footnote-ref" href="#fn:telemetry">11</a></sup></li>
+</ul>
+<p>A phone you truly owned, one that lasted and served only you, would earn less from every one of these. The incentives point one way, and the phones we get follow them.</p>
+<h3 id="the-one-thing-they-won-t-hand-over">The one thing they won't hand over</h3>
+<p>AI agents can already operate a computer for you. In a recent demo, an assistant took spoken requests and worked across apps, arranging windows and editing a photo, faster than a person could.<sup id="fnref:skydive"><a class="footnote-ref" href="#fn:skydive">12</a></sup> That is only an app controlling other apps. An OS and a chip designed around such an agent from the start could do far more, for the device's owner.</p>
+<p>On phones, that power stays with the platforms. Since October 2025 Google Play has banned apps that use Android's accessibility features to act autonomously, while Gemini gets system-level access to operate apps.<sup id="fnref:android"><a class="footnote-ref" href="#fn:android">13</a></sup> Apple's sandbox stops apps from touching each other, and when the EU required equal access for rival AI assistants, Apple withheld Siri's AI features from EU iPhones rather than comply.<sup id="fnref:apple"><a class="footnote-ref" href="#fn:apple">14</a></sup> In China, when one phone shipped with an agent that could use other apps for you, 151 apps blocked it, and it was shut down.<sup id="fnref:doubao"><a class="footnote-ref" href="#fn:doubao">15</a></sup></p>
+<p>The agent that could finally make your phone work for you is the one thing the industry will not let you control.</p>
+<h3 id="a-phone-you-actually-own">A phone you actually own</h3>
+<p>A product that is missing because it doesn't suit the incumbents is also a market gap. Fairphone grew 42% in 2025 while the global market shrank.<sup id="fnref2:fairphone"><a class="footnote-ref" href="#fn:fairphone">2</a></sup> India, a huge market buying mostly budget phones, has no mass-market option of this kind.</p>
+<p>What would a phone you actually own look like, built from the ground up for a world with AI? Four principles:</p>
+<ol>
+<li><strong>It works for its owner</strong>, whatever it cost:
+   - <strong>Not selling you:</strong> no tracking, ads or defaults sold to the highest bidder.
+   - <strong>No forced upgrades:</strong> no cut-short support, no slowdowns, no parts locked to the phone.
+   - <strong>No lock-in:</strong> apps work together, your data moves with you, and you choose your agent and store.
+   - <strong>No paying twice:</strong> no subscriptions you don't need, no hidden cuts on what you buy.<sup id="fnref:practices"><a class="footnote-ref" href="#fn:practices">16</a></sup></li>
+<li><strong>It's AI-centric from the ground up.</strong> The chip, the OS and the way you use the phone are all designed around an agent that acts on your intent, not around apps. Each task goes where it fits best: on the phone, to the cloud, or back to you.<sup id="fnref:split"><a class="footnote-ref" href="#fn:split">17</a></sup></li>
+<li><strong>It's modular and built to last.</strong> Repair, replace and upgrade the hardware to fit your needs, so the phone keeps pace with AI without being thrown away. Need more battery? Swap in a spare or attach a bigger one, instead of carrying a power bank. Software support lasts as long as the hardware.</li>
+<li><strong>It's secure and trustworthy.</strong> An agent that can act for you must be safe by design. You can see what it does and what data leaves the phone, it asks before anything you can't undo, and no one else can take it over.<sup id="fnref:security"><a class="footnote-ref" href="#fn:security">18</a></sup></li>
+</ol>
+<p>India is building a phone industry of its own. It should not copy the pernicious, ultra-capitalist model of Samsung, Apple and Google, whose phones keep extracting from their owners long after the sale. It should build on this philosophy instead: phones that belong to the people who pay for them.</p>
+<h3 id="references">References</h3>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:samsung">
+<p>The Galaxy S25 launched in early 2025 on One UI 7, which allowed bootloader unlocking. One UI 8 removed the "OEM unlocking" option (<a target="_blank" rel="noopener" href="https://9to5google.com/2025/07/26/samsung-galaxy-one-ui-8-bootloader-unlock/">9to5Google</a>, <a target="_blank" rel="noopener" href="https://www.sammobile.com/news/say-goodbye-to-your-custom-roms-as-one-ui-8-kills-bootloader-unlock/">SamMobile</a>), including on non-US models, where unlocking had previously been allowed (<a target="_blank" rel="noopener" href="https://www.androidauthority.com/samsung-bootloader-unlocking-disabled-one-ui-8-3581366">Android Authority</a>). Samsung made no official announcement (<a target="_blank" rel="noopener" href="https://www.business-standard.com/technology/tech-news/one-ui-8-prevents-bootloader-unlock-on-samsung-galaxy-phones-what-it-means-125072900357_1.html">Business Standard</a>).&#160;<a class="footnote-backref" href="#fnref:samsung" title="Jump back to footnote 1 in the text">↩</a></p>
+</li>
+<li id="fn:fairphone">
+<p>Fairphone (Gen. 6), launched 2025 at €599: 12 user-replaceable parts, support to 2033 (<a target="_blank" rel="noopener" href="https://www.fairphone.com/wp-content/uploads/2025/07/The-Fairphone-Gen.-6-Press-Release-Final.docx.pdf">Fairphone</a>). Fairphone shipped 145,259 phones in 2025, up 42%, while the global market shrank (<a target="_blank" rel="noopener" href="https://www.fairphone.com/press/pdf/Fairphone%27s%20Smartphone%20Shipments%20Surged%20by%2042%25%20in%202025%20-%20Despite%20Shrinking%20Global%20Smartphone%20Market.pdf">Fairphone press release</a>).&#160;<a class="footnote-backref" href="#fnref:fairphone" title="Jump back to footnote 2 in the text">↩</a><a class="footnote-backref" href="#fnref2:fairphone" title="Jump back to footnote 2 in the text">↩</a></p>
+</li>
+<li id="fn:hmd">
+<p><a target="_blank" rel="noopener" href="https://www.ifixit.com/News/97701/hmd-skyline-a-new-twist-on-repairable-smartphone-design">iFixit: HMD Skyline</a> (2024).&#160;<a class="footnote-backref" href="#fnref:hmd" title="Jump back to footnote 3 in the text">↩</a></p>
+</li>
+<li id="fn:xcover">
+<p>Galaxy XCover 7 Pro: IP68-rated with a user-removable battery (<a target="_blank" rel="noopener" href="https://www.bgr.com/2208008/why-phones-dont-have-removeable-batteries-anymore/">BGR</a>).&#160;<a class="footnote-backref" href="#fnref:xcover" title="Jump back to footnote 4 in the text">↩</a></p>
+</li>
+<li id="fn:tecno">
+<p>Tecno's modular concept, MWC 2026: 4.9 mm base phone with magnetic camera, battery and walkie-talkie modules; no price or ship date (<a target="_blank" rel="noopener" href="https://www.engadget.com/mobile/smartphones/at-mwc-tecnos-super-thin-modular-concept-phone-doesnt-even-have-a-wired-charging-port-123129135.html">Engadget</a>). Earlier modular attempts (Google's Project Ara, LG G5, Moto Mods) were cancelled or dropped between 2016 and 2020.&#160;<a class="footnote-backref" href="#fnref:tecno" title="Jump back to footnote 5 in the text">↩</a></p>
+</li>
+<li id="fn:repair">
+<p>Apple's parts pairing ties screens, batteries and cameras to a phone's serial number. Oregon banned the practice for devices made from 2025, over Apple's opposition (<a target="_blank" rel="noopener" href="https://techcrunch.com/2024/03/27/oregon-signs-right-to-repair-into-law">TechCrunch</a>, <a target="_blank" rel="noopener" href="https://tomsguide.com/phones/iphones/apples-lobbying-against-a-right-to-repair-bill-in-oregon-despite-supporting-one-in-california">Tom's Guide</a>). Apple slowed older iPhones with worn batteries without telling users; France fined it €25M for this omission in 2020 (<a target="_blank" rel="noopener" href="https://techcrunch.com/2020/02/07/apple-fined-27-million-for-throttling-old-iphones-without-telling-users">TechCrunch</a>). The EU requires user-replaceable batteries from February 2027, with an exemption for durable, water-sealed phones (<a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html">EUR-Lex</a>).&#160;<a class="footnote-backref" href="#fnref:repair" title="Jump back to footnote 6 in the text">↩</a></p>
+</li>
+<li id="fn:support">
+<p>Original Pixel (2016): two years of OS updates (<a target="_blank" rel="noopener" href="https://9to5google.com/2016/10/19/pixel-and-pixel-xl-guaranteed-software-updates-until-at-least-october-2018/">9to5Google</a>). Pixel 8 (2023) and Galaxy S24 (2024): seven years (<a target="_blank" rel="noopener" href="https://www.engadget.com/samsung-pledges-seven-years-of-updates-for-s24-series-180844109.html">Engadget</a>). EU ecodesign rules, applying from June 2025, require five years of OS updates and seven years of spare parts (<a target="_blank" rel="noopener" href="https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en">European Commission</a>).&#160;<a class="footnote-backref" href="#fnref:support" title="Jump back to footnote 7 in the text">↩</a></p>
+</li>
+<li id="fn:stores">
+<p>Apple and Google take 15–30% of in-app sales. In 2025 Apple was held in contempt for charging 27% on purchases made through outside links, and the judge found an Apple executive's testimony contained "outright lies" (<a target="_blank" rel="noopener" href="https://www.macrumors.com/2025/05/01/apple-vp-criminal-contempt-outright-lies-epic-case">MacRumors</a>). India's CCI fined Google ₹1,337.76 crore in 2022 for abusing its dominance in Android (<a target="_blank" rel="noopener" href="https://www.barandbench.com/news/litigation/cci-imposes-1337-crore-penalty-google-anti-competitive-practices-android-mobile-devices">Bar &amp; Bench</a>).&#160;<a class="footnote-backref" href="#fnref:stores" title="Jump back to footnote 8 in the text">↩</a></p>
+</li>
+<li id="fn:defaults">
+<p>$20B to Apple in 2022, 36% of Google's Safari search ad revenue (<a target="_blank" rel="noopener" href="https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says">Bloomberg</a>); about $8B to Samsung over 2020–23 (<a target="_blank" rel="noopener" href="https://www.phonearena.com/news/Revealed-in-court-Google-paid-8-billion-over-4-years-to-make-its-services-default-on-Samsung-devices_id152563">PhoneArena</a>); further payments to Samsung for preinstalling Gemini (<a target="_blank" rel="noopener" href="https://www.bloomberg.com/news/articles/2025-04-21/google-paid-samsung-enormous-sums-for-gemini-ai-app-installs">Bloomberg</a>). A US court ruled Google a search monopolist in 2024 (<a target="_blank" rel="noopener" href="https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google">DOJ</a>).&#160;<a class="footnote-backref" href="#fnref:defaults" title="Jump back to footnote 9 in the text">↩</a></p>
+</li>
+<li id="fn:glance">
+<p><a target="_blank" rel="noopener" href="https://business-standard.com/amp/article/technology/lockscreen-platform-glance-s-active-user-base-in-india-hits-140mn-in-q1cy21-121071300635_1.html">Business Standard</a>, 2021.&#160;<a class="footnote-backref" href="#fnref:glance" title="Jump back to footnote 10 in the text">↩</a></p>
+</li>
+<li id="fn:telemetry">
+<p>Idle iPhones and Android phones contacted Apple or Google about every 4.5 minutes, with analytics opt-outs on (<a target="_blank" rel="noopener" href="https://www.scss.tcd.ie/Doug.Leith/pubs/apple_google2.pdf">Leith, Trinity College Dublin, 2021</a>). Every Android variant tested except /e/OS collected the list of installed apps with no opt-out (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9847909">Liu, Patras &amp; Leith, PLOS ONE 2023</a>). Both studies tested 2020–21 software. A US jury found in 2025 that Google kept collecting app-activity data from users who had switched the setting off (<a target="_blank" rel="noopener" href="https://news.bloomberglaw.com/litigation/google-violated-privacy-of-nearly-100-million-users-jury-finds">Bloomberg Law</a>). The FCC fined the four largest US carriers about $196M for selling customers' real-time location (<a target="_blank" rel="noopener" href="https://docs.fcc.gov/public/attachments/DOC-402213A1.pdf">FCC</a>).&#160;<a class="footnote-backref" href="#fnref:telemetry" title="Jump back to footnote 11 in the text">↩</a></p>
+</li>
+<li id="fn:skydive">
+<p>Demo of Skydive, an unreleased desktop agent, December 2026: from voice requests it opened and arranged browser windows, took a webcam photo and removed its background in Photoshop (<a target="_blank" rel="noopener" href="https://lnkd.in/p/gpvGnyPg">LinkedIn video</a>).&#160;<a class="footnote-backref" href="#fnref:skydive" title="Jump back to footnote 12 in the text">↩</a></p>
+</li>
+<li id="fn:android">
+<p>Play policy prohibits "any use of the Accessibility API that enables an app to autonomously initiate, plan, and execute actions or decisions" (<a target="_blank" rel="noopener" href="https://support.google.com/googleplay/android-developer/answer/10964491">Google Play</a>, <a target="_blank" rel="noopener" href="https://support.google.com/googleplay/android-developer/answer/16550159">announcement</a>). Android's agent interface, AppFunctions, is callable only by "authorized system assistants" (<a target="_blank" rel="noopener" href="https://developer.android.com/ai/appfunctions">Android Developers</a>). In US trial testimony, Perplexity said Motorola couldn't make it the default assistant because of Google's contracts (<a target="_blank" rel="noopener" href="https://www.bloomberg.com/news/articles/2025-04-23/perplexity-executive-says-google-blocked-motorola-s-use-of-ai-assistant">Bloomberg</a>). The EU has ordered Google to open these features to rival assistants by August 2027 (<a target="_blank" rel="noopener" href="https://digital-markets-act.ec.europa.eu/commission-provides-guidance-google-ai-interoperability-android-and-sharing-google-search-data-under-2026-07-16_en">European Commission</a>).&#160;<a class="footnote-backref" href="#fnref:android" title="Jump back to footnote 13 in the text">↩</a></p>
+</li>
+<li id="fn:apple">
+<p>iOS sandboxing "is designed to prevent apps from gathering or modifying information stored by other apps" (<a target="_blank" rel="noopener" href="https://support.apple.com/guide/security/security-of-runtime-process-sec15bfe098e/web">Apple</a>). App Review guideline 2.5.2 bars code that changes the functionality of other apps (<a target="_blank" rel="noopener" href="https://developer.apple.com/app-store/review/guidelines/">Apple</a>). Apple withheld Siri's AI features from EU iPhones and iPads in June 2026 (<a target="_blank" rel="noopener" href="https://www.apple.com/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/">Apple Newsroom</a>).&#160;<a class="footnote-backref" href="#fnref:apple" title="Jump back to footnote 14 in the text">↩</a></p>
+</li>
+<li id="fn:doubao">
+<p>ByteDance's Doubao agent on ZTE Nubia phones: WeChat, Taobao and 149 other apps opted out, and the agent was disabled in December 2026 (<a target="_blank" rel="noopener" href="https://www.yicaiglobal.com/news/wechat-taobao-honor-of-kings-among-151-apps-to-reject-doubao-phone-assistant">Yicai</a>, <a target="_blank" rel="noopener" href="https://www.yicaiglobal.com/news/bytedances-nubia-to-disable-ai-agent-services-amid-permission-refusal-from-key-apps">Yicai</a>, <a target="_blank" rel="noopener" href="https://www.lawfaremedia.org/article/china-s-agentic-ai-controversy">Lawfare</a>).&#160;<a class="footnote-backref" href="#fnref:doubao" title="Jump back to footnote 15 in the text">↩</a></p>
+</li>
+<li id="fn:practices">
+<p>Practices this rules out (sources in the notes above): tracking by default and settings that say "off" but keep collecting; lock-screen and system ads; defaults sold to the highest bidder; slowing older phones, sealed batteries and parts locked to the phone; short software support; blocking the agent or app store you choose; store cuts passed on to you; data locked in so switching is painful; features held back to sell the next model; notifications designed to keep you hooked.&#160;<a class="footnote-backref" href="#fnref:practices" title="Jump back to footnote 16 in the text">↩</a></p>
+</li>
+<li id="fn:split">
+<p>Small models for wake words, speech, text recognition and translation already run on budget phones; flagships run roughly 3-billion-parameter models for replies, rewriting and short summaries; long documents, fresh information and heavy reasoning need the cloud (<a target="_blank" rel="noopener" href="https://www.samsung.com/ae/support/mobile-devices/how-to-distinguish-between-on-device-functions-and-cloud-based-functions-among-new-ai-features/">Samsung on-device vs. cloud features</a>, <a target="_blank" rel="noopener" href="https://www.apple.com/newsroom/2025/06/apple-intelligence-gets-even-more-powerful-with-new-capabilities-across-apple-devices/">Apple</a>).&#160;<a class="footnote-backref" href="#fnref:split" title="Jump back to footnote 17 in the text">↩</a></p>
+</li>
+<li id="fn:security">
+<p>The platforms' case for restricting agents is real: "many Android banking Trojans are little more than accessibility API wrappers" (<a target="_blank" rel="noopener" href="https://www.malwarebytes.com/blog/mobile/2026/03/google-cracks-down-on-android-apps-abusing-accessibility">Malwarebytes</a>), and banks say they can't tell an agent's taps from the user's (<a target="_blank" rel="noopener" href="https://www.lawfaremedia.org/article/china-s-agentic-ai-controversy">Lawfare</a>). The answer is an agent secured by design, not a ban.&#160;<a class="footnote-backref" href="#fnref:security" title="Jump back to footnote 18 in the text">↩</a></p>
+</li>
+</ol>
+</div>
+</main>
+<footer class="band"><p><a href="/" style="color:inherit">Random Musings</a>. All opinions in this blog are mine and mine alone.</p></footer>
+</body>
+</html>
+{% endraw %}
